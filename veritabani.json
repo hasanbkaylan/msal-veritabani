@@ -20,6 +20,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "YİĞİT",
+    "soyad": "ABALI",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "BEREN ELA",
     "soyad": "ABBASOĞLU",
     "rol": "Öğrenci"
@@ -140,6 +145,16 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "SAMİ OĞUZ",
+    "soyad": "AKBAYRAK",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MESUT",
+    "soyad": "AKBURAK",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "İLKER",
     "soyad": "AKCA",
     "rol": "Öğrenci"
@@ -147,6 +162,11 @@
   {
     "ad": "İREMSU",
     "soyad": "AKDAĞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "CEMRE",
+    "soyad": "AKDEMİR",
     "rol": "Öğrenci"
   },
   {
@@ -168,6 +188,11 @@
     "ad": "LEVENT",
     "soyad": "AKEL",
     "rol": "Öğretmen"
+  },
+  {
+    "ad": "AZRA",
+    "soyad": "AKFIRAT",
+    "rol": "Öğrenci"
   },
   {
     "ad": "SULTAN",
@@ -241,11 +266,6 @@
   },
   {
     "ad": "AYŞE",
-    "soyad": "AKKUŞ",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "KARDELEN",
     "soyad": "AKKUŞ",
     "rol": "Öğrenci"
   },
@@ -395,6 +415,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "AYŞEGÜL",
+    "soyad": "ALPTÜRKER",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ELVİN",
     "soyad": "ALTIN",
     "rol": "Öğrenci"
@@ -415,6 +440,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "EMİRHAN",
+    "soyad": "ALTUNDAĞ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "EDA",
     "soyad": "ALTUNDAŞ",
     "rol": "Öğrenci"
@@ -427,6 +457,11 @@
   {
     "ad": "SEMANUR",
     "soyad": "ALTUN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "EGE BATUHAN",
+    "soyad": "ALTUNTAŞ",
     "rol": "Öğrenci"
   },
   {
@@ -510,9 +545,24 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "EFE CAN",
+    "soyad": "ARSLAN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "FATOŞ BEREN",
+    "soyad": "ARSLANTAŞ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "BURÇİN",
     "soyad": "ARSLANTÜRK",
     "rol": "Öğretmen"
+  },
+  {
+    "ad": "ALMİNA",
+    "soyad": "ASLAN",
+    "rol": "Öğrenci"
   },
   {
     "ad": "BELİNAY",
@@ -530,17 +580,17 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "İLAYDA",
-    "soyad": "ASLAN",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "OKAN",
     "soyad": "ASLANKIRAN",
     "rol": "Öğrenci"
   },
   {
     "ad": "MUHAMMED MUSTAFA",
+    "soyad": "ASLAN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "SAMET",
     "soyad": "ASLAN",
     "rol": "Öğrenci"
   },
@@ -640,6 +690,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "ARJİN",
+    "soyad": "AYDIN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "SALİH",
     "soyad": "AYDIN",
     "rol": "Öğrenci"
@@ -687,6 +742,11 @@
   {
     "ad": "SEVİM DURU",
     "soyad": "AYTEKİN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "AYSİMA",
+    "soyad": "AZDİR",
     "rol": "Öğrenci"
   },
   {
@@ -750,6 +810,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "HİRANUR",
+    "soyad": "BAL",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "FATIMA BETÜL",
     "soyad": "BALİ",
     "rol": "Öğrenci"
@@ -797,6 +862,11 @@
   {
     "ad": "HÜSEYİN ARDA",
     "soyad": "BAŞKURT",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "BADE",
+    "soyad": "BAŞPINAR",
     "rol": "Öğrenci"
   },
   {
@@ -860,6 +930,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "NİL",
+    "soyad": "BERGE",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "KARDELEN HİLAL",
     "soyad": "BERK",
     "rol": "Öğrenci"
@@ -887,6 +962,11 @@
   {
     "ad": "ELİF ÜLKÜ",
     "soyad": "BIÇAK",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "GAMZE SEMA",
+    "soyad": "BIYIKLIOĞLU",
     "rol": "Öğrenci"
   },
   {
@@ -921,6 +1001,11 @@
   },
   {
     "ad": "HAYRUNİSA",
+    "soyad": "BİLGİN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MERDAN",
     "soyad": "BİLGİN",
     "rol": "Öğrenci"
   },
@@ -990,6 +1075,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "CEMRE",
+    "soyad": "BOZDOĞAN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "GÜLSU",
     "soyad": "BOZKURT",
     "rol": "Öğrenci"
@@ -1017,6 +1107,11 @@
   {
     "ad": "YAVUZ SELİM",
     "soyad": "BUDAKLI",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MUHAMMED EMRE",
+    "soyad": "BUDAK",
     "rol": "Öğrenci"
   },
   {
@@ -1160,27 +1255,12 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "SEMANUR",
-    "soyad": "COŞKUNER",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "MEHMET EYMEN",
     "soyad": "COŞKUN",
     "rol": "Öğrenci"
   },
   {
-    "ad": "ALİ BERKE",
-    "soyad": "ÇABUK",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "ELİF ECE",
-    "soyad": "ÇAĞLAR",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "İKRA YAĞMUR",
     "soyad": "ÇAĞLAR",
     "rol": "Öğrenci"
   },
@@ -1217,6 +1297,11 @@
   {
     "ad": "YÜSRA",
     "soyad": "ÇAKIR",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "KADRİYE",
+    "soyad": "ÇALICIOĞLU",
     "rol": "Öğrenci"
   },
   {
@@ -1295,11 +1380,6 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "EYLÜL NİSA",
-    "soyad": "ÇELİK",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "HAKAN",
     "soyad": "ÇELİK",
     "rol": "Müdür"
@@ -1321,6 +1401,11 @@
   },
   {
     "ad": "MİRAÇ ELA",
+    "soyad": "ÇELİK",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "NEHİR",
     "soyad": "ÇELİK",
     "rol": "Öğrenci"
   },
@@ -1465,12 +1550,22 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "MEHMET METE",
+    "soyad": "ÇOBAN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "YAREN",
     "soyad": "ÇOBAN",
     "rol": "Öğrenci"
   },
   {
     "ad": "BAŞAK",
+    "soyad": "ÇOLAK",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "DAMLA",
     "soyad": "ÇOLAK",
     "rol": "Öğrenci"
   },
@@ -1575,8 +1670,8 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "BARAN",
-    "soyad": "DELİBAŞ",
+    "ad": "HAVVA",
+    "soyad": "DEMİRAL",
     "rol": "Öğrenci"
   },
   {
@@ -1601,6 +1696,11 @@
   },
   {
     "ad": "EBUBEKİR",
+    "soyad": "DEMİR",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "HASAN",
     "soyad": "DEMİR",
     "rol": "Öğrenci"
   },
@@ -1632,6 +1732,11 @@
   {
     "ad": "MURAT",
     "soyad": "DEMİRKOL",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "NİSANUR",
+    "soyad": "DEMİR",
     "rol": "Öğrenci"
   },
   {
@@ -1705,6 +1810,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "ANIL",
+    "soyad": "DOĞAN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "NİLAYSU",
     "soyad": "DOĞANAY",
     "rol": "Öğrenci"
@@ -1735,6 +1845,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "TESLİME SİNEM",
+    "soyad": "DOĞAN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "MELİKE",
     "soyad": "DOLAŞ",
     "rol": "Öğrenci"
@@ -1742,6 +1857,16 @@
   {
     "ad": "RABİA",
     "soyad": "DOLAŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "YELDA",
+    "soyad": "DOLAŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "OMAR",
+    "soyad": "DOMIATY",
     "rol": "Öğrenci"
   },
   {
@@ -1810,6 +1935,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "FEYZA",
+    "soyad": "EFETÜRK",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "MAHİNUR",
     "soyad": "EKEN",
     "rol": "Öğrenci"
@@ -1840,13 +1970,13 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "ZELAL",
-    "soyad": "EKİNCİ",
+    "ad": "MERT",
+    "soyad": "EKSİK",
     "rol": "Öğrenci"
   },
   {
-    "ad": "MERT",
-    "soyad": "EKSİK",
+    "ad": "MUHAMMET NUR",
+    "soyad": "ELALLUŞ",
     "rol": "Öğrenci"
   },
   {
@@ -1900,9 +2030,9 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "YAĞMUR",
+    "ad": "EYLEM",
     "soyad": "ERDOĞAN",
-    "rol": "Öğrenci"
+    "rol": "Öğretmen"
   },
   {
     "ad": "ZİLAN",
@@ -1955,11 +2085,6 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "DENİZ",
-    "soyad": "ERKAN",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "HÜSNA GÜL",
     "soyad": "ERKAN",
     "rol": "Öğrenci"
@@ -1995,13 +2120,13 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "HAVİN",
+    "ad": "KAYRA",
     "soyad": "EROL",
     "rol": "Öğrenci"
   },
   {
-    "ad": "KAYRA",
-    "soyad": "EROL",
+    "ad": "SEMANUR",
+    "soyad": "ER",
     "rol": "Öğrenci"
   },
   {
@@ -2025,6 +2150,11 @@
     "rol": "Müdür Yardımcısı"
   },
   {
+    "ad": "DEVRİM RAMAN",
+    "soyad": "ERTAŞ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "MUHAMMED",
     "soyad": "ERTAŞ",
     "rol": "Öğrenci"
@@ -2032,11 +2162,6 @@
   {
     "ad": "ELVİN",
     "soyad": "ERTAV",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "ESMANUR",
-    "soyad": "ERTEKİN",
     "rol": "Öğrenci"
   },
   {
@@ -2065,8 +2190,18 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "HİKMET",
+    "soyad": "ES",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "İSLAM",
     "soyad": "ESKEİF",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "EBRAR ŞİFA",
+    "soyad": "ESKİNÖZ",
     "rol": "Öğrenci"
   },
   {
@@ -2087,6 +2222,11 @@
   {
     "ad": "NAZLISU",
     "soyad": "ETYEMEZ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "EMİR KAAN",
+    "soyad": "FEHMİCAN",
     "rol": "Öğrenci"
   },
   {
@@ -2115,6 +2255,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "BETÜL",
+    "soyad": "GENÇ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "YİĞİTHAN",
     "soyad": "GENÇ",
     "rol": "Öğrenci"
@@ -2127,11 +2272,6 @@
   {
     "ad": "MEHMET MİRAÇ",
     "soyad": "GEZER",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "İNCİ BERAY",
-    "soyad": "GÖĞEBAKAN",
     "rol": "Öğrenci"
   },
   {
@@ -2152,6 +2292,11 @@
   {
     "ad": "ALİ KAYA",
     "soyad": "GÖKALP",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "TUNAHAN",
+    "soyad": "GÖKCE",
     "rol": "Öğrenci"
   },
   {
@@ -2260,6 +2405,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "ANIL ADEM",
+    "soyad": "GÜLER",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "DURU",
     "soyad": "GÜLER",
     "rol": "Öğrenci"
@@ -2300,6 +2450,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "FURKAN",
+    "soyad": "GÜLSEVER",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "MEHMET EFE",
     "soyad": "GÜLTEPE",
     "rol": "Öğrenci"
@@ -2307,11 +2462,6 @@
   {
     "ad": "ZEYNEP",
     "soyad": "GÜL",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "SEYFETTİN",
-    "soyad": "GÜMÜŞ",
     "rol": "Öğrenci"
   },
   {
@@ -2326,11 +2476,6 @@
   },
   {
     "ad": "AHMET BEHLÜL",
-    "soyad": "GÜNDOĞAN",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "SALİH",
     "soyad": "GÜNDOĞAN",
     "rol": "Öğrenci"
   },
@@ -2356,6 +2501,16 @@
   },
   {
     "ad": "HELİN",
+    "soyad": "GÜNEŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MEHMET ALİ",
+    "soyad": "GÜNEŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "NİSANUR",
     "soyad": "GÜNEŞ",
     "rol": "Öğrenci"
   },
@@ -2387,6 +2542,11 @@
   {
     "ad": "HÜSEYİN BUĞRA",
     "soyad": "GÜN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "İLKİM",
+    "soyad": "GÜNOVA",
     "rol": "Öğrenci"
   },
   {
@@ -2515,6 +2675,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "CEREN",
+    "soyad": "HÜTHÜT",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "İCLAL",
     "soyad": "IRMAK",
     "rol": "Öğrenci"
@@ -2555,12 +2720,22 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "ZEYNEP KÜBRA",
+    "soyad": "İÇYER",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "MUSA",
     "soyad": "İĞDE",
     "rol": "Öğrenci"
   },
   {
     "ad": "BATUHAN",
+    "soyad": "İLHAN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "DENİZ MELİSA",
     "soyad": "İLHAN",
     "rol": "Öğrenci"
   },
@@ -2575,8 +2750,8 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "SENA",
-    "soyad": "İLKAN",
+    "ad": "SÜMEYYE",
+    "soyad": "İLHAN",
     "rol": "Öğrenci"
   },
   {
@@ -2637,6 +2812,11 @@
   {
     "ad": "EYŞAN SILA",
     "soyad": "İNEL",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "RODİ",
+    "soyad": "İPEK",
     "rol": "Öğrenci"
   },
   {
@@ -3015,6 +3195,11 @@
     "rol": "Öğretmen"
   },
   {
+    "ad": "YADİGAR ÜMMÜHAN",
+    "soyad": "KAYA",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "YAĞMUR",
     "soyad": "KAYA",
     "rol": "Öğrenci"
@@ -3055,11 +3240,6 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "FURKAN",
-    "soyad": "KAZAK",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "ADA",
     "soyad": "KEÇELİ",
     "rol": "Öğrenci"
@@ -3087,6 +3267,11 @@
   {
     "ad": "ECRİN",
     "soyad": "KEMER",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "NURSİMA",
+    "soyad": "KENDİR",
     "rol": "Öğrenci"
   },
   {
@@ -3145,6 +3330,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "YİĞİT",
+    "soyad": "KIRMIZI",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "BERİKA TÜRKAN",
     "soyad": "KISACIK",
     "rol": "Öğrenci"
@@ -3152,6 +3342,11 @@
   {
     "ad": "SEVDEGÜL",
     "soyad": "KIZILKAYA",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "GÜLÜSTAN",
+    "soyad": "KİLOĞLU",
     "rol": "Öğrenci"
   },
   {
@@ -3165,12 +3360,12 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "DOĞAN FATİH",
-    "soyad": "KOÇ",
+    "ad": "ŞEVVAL",
+    "soyad": "KOÇAK",
     "rol": "Öğrenci"
   },
   {
-    "ad": "DÖNDÜ",
+    "ad": "DOĞAN FATİH",
     "soyad": "KOÇ",
     "rol": "Öğrenci"
   },
@@ -3200,6 +3395,11 @@
     "rol": "Öğretmen"
   },
   {
+    "ad": "ARJİN",
+    "soyad": "KORKMAZ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ELA",
     "soyad": "KORKMAZ",
     "rol": "Öğrenci"
@@ -3218,6 +3418,11 @@
     "ad": "SEVGİ",
     "soyad": "KORKMAZ",
     "rol": "Öğretmen"
+  },
+  {
+    "ad": "SEHER NAZ",
+    "soyad": "KORKUTAN",
+    "rol": "Öğrenci"
   },
   {
     "ad": "EMİR",
@@ -3272,6 +3477,11 @@
   {
     "ad": "ALİ KEMAL",
     "soyad": "KÖYLÜ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "DİLAN",
+    "soyad": "KULTEKİN",
     "rol": "Öğrenci"
   },
   {
@@ -3342,11 +3552,6 @@
   {
     "ad": "ALMİNA",
     "soyad": "KUŞ",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "ASYA",
-    "soyad": "KUTLU",
     "rol": "Öğrenci"
   },
   {
@@ -3425,8 +3630,23 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "EDANUR",
+    "soyad": "MENTEŞ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ELANUR",
     "soyad": "MENTEŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "UMUT EREN",
+    "soyad": "MERAL",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "AFRA BETÜL",
+    "soyad": "MERT",
     "rol": "Öğrenci"
   },
   {
@@ -3470,6 +3690,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "MUHAMMED",
+    "soyad": "MUHAMMED",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "MEHMET EGE",
     "soyad": "MUTLU",
     "rol": "Öğrenci"
@@ -3500,6 +3725,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "RABİA",
+    "soyad": "OĞUR",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ZEYNEP",
     "soyad": "OĞUZ",
     "rol": "Öğrenci"
@@ -3515,8 +3745,18 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "MUSTAFA",
+    "soyad": "OKTAY",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "YUSUF TAHA",
     "soyad": "OKUMUŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "YUSUF",
+    "soyad": "OLABI",
     "rol": "Öğrenci"
   },
   {
@@ -3532,6 +3772,11 @@
   {
     "ad": "MEHMET EMİN",
     "soyad": "ONAT",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "HATİCE KÜBRA",
+    "soyad": "ONAY",
     "rol": "Öğrenci"
   },
   {
@@ -3561,11 +3806,6 @@
   },
   {
     "ad": "MAZLUM BERAT",
-    "soyad": "ORHAN",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "YAĞMUR",
     "soyad": "ORHAN",
     "rol": "Öğrenci"
   },
@@ -3625,11 +3865,6 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "HAZAL",
-    "soyad": "ÖNGÜN",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "HIDIR DENİZ",
     "soyad": "ÖPÇİN",
     "rol": "Öğrenci"
@@ -3640,8 +3875,18 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "SÜMEYYE",
+    "soyad": "ÖTÜN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "BEGÜM GÜLSÜM",
     "soyad": "ÖZAR",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "ENVER RÜZGAR",
+    "soyad": "ÖZAVCI",
     "rol": "Öğrenci"
   },
   {
@@ -3815,11 +4060,6 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "CEREN",
-    "soyad": "ÖZTOK",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "SUDENAZ",
     "soyad": "ÖZTUNÇ",
     "rol": "Öğrenci"
@@ -3850,11 +4090,6 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "BAHARNUR",
-    "soyad": "ÖZYURT",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "MİRAÇ",
     "soyad": "ÖZYURT",
     "rol": "Öğrenci"
@@ -3880,6 +4115,21 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "İBRAHİM BUĞRAHAN",
+    "soyad": "PEK",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MİRAY",
+    "soyad": "PINARBAŞI",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "LEVENT EMİR",
+    "soyad": "PINAR",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "YAĞMUR",
     "soyad": "PINAR",
     "rol": "Öğrenci"
@@ -3887,6 +4137,16 @@
   {
     "ad": "EFE",
     "soyad": "PİŞGİN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "BUĞRA BERK",
+    "soyad": "PİŞKİN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "AZRA",
+    "soyad": "POLAT",
     "rol": "Öğrenci"
   },
   {
@@ -3898,6 +4158,11 @@
     "ad": "FERİDE",
     "soyad": "POLAT",
     "rol": "Öğretmen"
+  },
+  {
+    "ad": "HALİL",
+    "soyad": "POLAT",
+    "rol": "Öğrenci"
   },
   {
     "ad": "HAVVA",
@@ -3927,6 +4192,11 @@
   {
     "ad": "MİRAÇ",
     "soyad": "SALATAN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "YAKUP",
+    "soyad": "SALHAN",
     "rol": "Öğrenci"
   },
   {
@@ -3960,8 +4230,8 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "MELİH",
-    "soyad": "SARI",
+    "ad": "MELEKSU",
+    "soyad": "SARIKAYA",
     "rol": "Öğrenci"
   },
   {
@@ -3972,6 +4242,11 @@
   {
     "ad": "EMİRHAN",
     "soyad": "SARİ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "ZEHRA BETÜL",
+    "soyad": "SAVAK",
     "rol": "Öğrenci"
   },
   {
@@ -4030,6 +4305,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "ZEYNEP",
+    "soyad": "SEVER",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "DENİZ",
     "soyad": "SEVİNÇ",
     "rol": "Öğrenci"
@@ -4062,11 +4342,6 @@
   {
     "ad": "YUSUF BURAK",
     "soyad": "SOYSAL",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "ELİF FATMANUR",
-    "soyad": "SÖKEMEN",
     "rol": "Öğrenci"
   },
   {
@@ -4140,8 +4415,18 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "EMRULLAH",
+    "soyad": "ŞAHBUDAK",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "MERAH",
     "soyad": "ŞAHHUD",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "ALEYNA SİMGE",
+    "soyad": "ŞAHİN",
     "rol": "Öğrenci"
   },
   {
@@ -4151,6 +4436,11 @@
   },
   {
     "ad": "ERDEM",
+    "soyad": "ŞAHİN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "FATMA",
     "soyad": "ŞAHİN",
     "rol": "Öğrenci"
   },
@@ -4166,6 +4456,11 @@
   },
   {
     "ad": "NARİN",
+    "soyad": "ŞAHİN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "UMUT",
     "soyad": "ŞAHİN",
     "rol": "Öğrenci"
   },
@@ -4215,6 +4510,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "EFDAL",
+    "soyad": "ŞEN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "GÜLÜZAR ECE",
     "soyad": "ŞENGEZER",
     "rol": "Öğrenci"
@@ -4231,6 +4531,11 @@
   },
   {
     "ad": "KÜBRA NUR",
+    "soyad": "ŞEN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MURAT",
     "soyad": "ŞEN",
     "rol": "Öğrenci"
   },
@@ -4350,6 +4655,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "BUĞLEM",
+    "soyad": "TEKDEMİR",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "KAYRA",
     "soyad": "TEKER",
     "rol": "Öğrenci"
@@ -4357,6 +4667,11 @@
   {
     "ad": "NİLAY",
     "soyad": "TEKGÖZ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "DERİN SU",
+    "soyad": "TEKİN",
     "rol": "Öğrenci"
   },
   {
@@ -4415,6 +4730,21 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "ELİF NUR",
+    "soyad": "TİKEN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MUHAMMET ALİ",
+    "soyad": "TİKEN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "RAVZA GÜL",
+    "soyad": "TİKEN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "İBRAHİM SEFA",
     "soyad": "TİLKİ",
     "rol": "Öğrenci"
@@ -4422,11 +4752,6 @@
   {
     "ad": "YİĞİT CAN",
     "soyad": "TİTİZ",
-    "rol": "Öğrenci"
-  },
-  {
-    "ad": "ECRİN",
-    "soyad": "TİZEL",
     "rol": "Öğrenci"
   },
   {
@@ -4455,6 +4780,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "BURAK",
+    "soyad": "TOKMAK",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ELA NURSİMA",
     "soyad": "TOMARZA",
     "rol": "Öğrenci"
@@ -4466,6 +4796,11 @@
   },
   {
     "ad": "AHMET ÜLKER",
+    "soyad": "TOPAKTAŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "ALPEREN",
     "soyad": "TOPAKTAŞ",
     "rol": "Öğrenci"
   },
@@ -4555,11 +4890,6 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "NİSANUR",
-    "soyad": "TUNÇ",
-    "rol": "Öğrenci"
-  },
-  {
     "ad": "YASEMİN",
     "soyad": "TUNÇ",
     "rol": "Öğrenci"
@@ -4582,6 +4912,11 @@
   {
     "ad": "ÇINAR BERK",
     "soyad": "TURGUT",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "DENİZ ÇINAR",
+    "soyad": "TURĞUT",
     "rol": "Öğrenci"
   },
   {
@@ -4790,6 +5125,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "NİMET DURU",
+    "soyad": "VAROĞLU",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "GÜLSİMA AYSEN",
     "soyad": "VAROL",
     "rol": "Öğretmen"
@@ -4802,6 +5142,11 @@
   {
     "ad": "UMUT",
     "soyad": "VURGUN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "HİRA NAZ",
+    "soyad": "YAĞIZ",
     "rol": "Öğrenci"
   },
   {
@@ -4855,6 +5200,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "AHMET ENES",
+    "soyad": "YAT",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ASYA NUR",
     "soyad": "YAVUZ",
     "rol": "Öğrenci"
@@ -4895,6 +5245,16 @@
     "rol": "Öğretmen"
   },
   {
+    "ad": "MEDİNE",
+    "soyad": "YERLİKAYA",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "YUSUF",
+    "soyad": "YESİN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ŞEYHMUS",
     "soyad": "YEŞİLAĞAÇ",
     "rol": "Öğretmen"
@@ -4925,13 +5285,28 @@
     "rol": "Öğrenci"
   },
   {
-    "ad": "ÜMMÜGÜLSÜM",
-    "soyad": "YEŞİLYURT",
+    "ad": "HAVİN TUANA",
+    "soyad": "YETİŞİR",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "BERAT",
+    "soyad": "YETİŞKİN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "MERYEM",
+    "soyad": "YETİŞKİN",
     "rol": "Öğrenci"
   },
   {
     "ad": "RÜYA",
     "soyad": "YETİŞ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "AZRA EDA",
+    "soyad": "YETKİN",
     "rol": "Öğrenci"
   },
   {
@@ -4960,6 +5335,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "CEMRE",
+    "soyad": "YILDIRIM",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "FAHRİ",
     "soyad": "YILDIRIM",
     "rol": "Öğretmen"
@@ -4970,7 +5350,17 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "NİSA",
+    "soyad": "YILDIRIM",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "PELİN",
+    "soyad": "YILDIRIM",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "SİMAY",
     "soyad": "YILDIRIM",
     "rol": "Öğrenci"
   },
@@ -4985,13 +5375,33 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "MUHAMMED ALİ",
+    "soyad": "YILDIZ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "ÜMMÜ NİSA",
     "soyad": "YILDIZ",
     "rol": "Öğrenci"
   },
   {
+    "ad": "BERİN",
+    "soyad": "YILGIN",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "HALİL",
     "soyad": "YILGIN",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "ABDULLAH ATAKAN",
+    "soyad": "YILMAZ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "AHMET",
+    "soyad": "YILMAZ",
     "rol": "Öğrenci"
   },
   {
@@ -5035,6 +5445,16 @@
     "rol": "Öğretmen"
   },
   {
+    "ad": "ELA NUR",
+    "soyad": "YILMAZ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "FEYZA BEREN",
+    "soyad": "YILMAZ",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "GAMZE",
     "soyad": "YILMAZ",
     "rol": "Öğrenci"
@@ -5046,6 +5466,11 @@
   },
   {
     "ad": "HATİCE",
+    "soyad": "YILMAZ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "İMREN",
     "soyad": "YILMAZ",
     "rol": "Öğrenci"
   },
@@ -5080,6 +5505,11 @@
     "rol": "Öğrenci"
   },
   {
+    "ad": "HİRA NUR",
+    "soyad": "YİĞİTER",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "AMIR MOHAMMAD",
     "soyad": "YOUSEFI",
     "rol": "Öğrenci"
@@ -5105,6 +5535,11 @@
     "rol": "Öğretmen"
   },
   {
+    "ad": "YAĞMUR",
+    "soyad": "YÜKKOL",
+    "rol": "Öğrenci"
+  },
+  {
     "ad": "EDA",
     "soyad": "YÜKSEL",
     "rol": "Öğrenci"
@@ -5117,6 +5552,11 @@
   {
     "ad": "MELİKE",
     "soyad": "YÜRELİ",
+    "rol": "Öğrenci"
+  },
+  {
+    "ad": "BURHAN",
+    "soyad": "YÜRÜK",
     "rol": "Öğrenci"
   },
   {
